@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pyright/
+dist/
+outbox/
+downloads/
+models/
+cache/
+config.toml
+.DS_Store
