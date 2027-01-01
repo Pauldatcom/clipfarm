@@ -8,4 +8,6 @@ downloads/
 models/
 cache/
 config.toml
+.pytest_cache/
+.ruff_cache/
 .DS_Store

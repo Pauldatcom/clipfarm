@@ -7,7 +7,14 @@ authors = [
     { name = "pauldatcom", email = "paul.bajodek@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    # faster-whisper passe metadata_errors= à av.open, retiré en av 16+
+    "av<16",
+    "edge-tts>=7.4.3",
+    "faster-whisper>=1.2.1",
+    "pillow>=13.0.0",
+    "yt-dlp>=2026.12.12",
+]
 
 [project.scripts]
 clipfarm = "clipfarm:main"
@@ -22,3 +29,9 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]
+
+[tool.ruff.lint]
+extend-select = ["I", "PLC0415"]
+
+[tool.pytest.ini_options]
+markers = ["integration: teste le rendu ffmpeg réel (skip si ffmpeg absent)"]
