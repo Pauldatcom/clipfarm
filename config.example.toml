@@ -1,0 +1,15 @@
+# Copier vers config.toml (ignoré de git) et adapter.
+
+[niche]
+keywords = "open source hardware"  # recherche YouTube (ytsearch) ; contenu réellement CC (le filtrage licence laisse peu passer les requêtes mainstream)
+sources = 2                        # nombre de vidéos téléchargées par run (la recherche creuse 20x plus)
+
+[segment]
+duration_seconds = 30         # segment recuté ; le hook TTS s'ajoute devant, le clip reste ≤ 60 s
+
+[tts]
+voice = "fr-FR-RemyMultilingualNeural"
+text = "Regarde bien ce gadget !"
+
+[whisper]
+model = "base"                # "small" = meilleurs sous-titres FR, téléchargement plus gros
